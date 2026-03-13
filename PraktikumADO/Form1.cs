@@ -101,7 +101,11 @@ namespace PraktikumADO
         {
             try
             {
-               
+                Koneksi();
+                conn.Open();
+
+                string query = "UPDATE Mahasiswa SET Alamat='Yogyakarta' WHERE NIM='23110100001'";
+                cmd = new SqlCommand(query, conn);
             }
             catch (Exception ex)
             {
