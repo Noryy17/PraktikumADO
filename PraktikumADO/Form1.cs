@@ -79,7 +79,12 @@ namespace PraktikumADO
         {
             try
             {
-                
+                Koneksi();
+                conn.Open();
+
+         
+                string query = "SELECT COUNT(*) FROM MataKuliah";
+                cmd = new SqlCommand(query, conn);
             }
             catch (Exception ex)
             {
