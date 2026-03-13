@@ -59,7 +59,11 @@ namespace PraktikumADO
         {
             try
             {
-                // Ruang kosong untuk kode Hitung Mhs nanti
+                Koneksi();
+                conn.Open();
+
+                string query = "SELECT COUNT(*) FROM Mahasiswa";
+                cmd = new SqlCommand(query, conn);
             }
             catch (Exception ex)
             {
